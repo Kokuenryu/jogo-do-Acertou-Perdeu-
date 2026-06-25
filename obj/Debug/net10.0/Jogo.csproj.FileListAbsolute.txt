@@ -1,0 +1,14 @@
+/home/henrique/Documents/ListaExercicios/Jogo/bin/Debug/net10.0/Jogo
+/home/henrique/Documents/ListaExercicios/Jogo/bin/Debug/net10.0/Jogo.deps.json
+/home/henrique/Documents/ListaExercicios/Jogo/bin/Debug/net10.0/Jogo.runtimeconfig.json
+/home/henrique/Documents/ListaExercicios/Jogo/bin/Debug/net10.0/Jogo.dll
+/home/henrique/Documents/ListaExercicios/Jogo/bin/Debug/net10.0/Jogo.pdb
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.GeneratedMSBuildEditorConfig.editorconfig
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.AssemblyInfoInputs.cache
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.AssemblyInfo.cs
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.csproj.CoreCompileInputs.cache
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.dll
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/refint/Jogo.dll
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.pdb
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/Jogo.genruntimeconfig.cache
+/home/henrique/Documents/ListaExercicios/Jogo/obj/Debug/net10.0/ref/Jogo.dll
